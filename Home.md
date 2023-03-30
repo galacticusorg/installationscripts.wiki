@@ -8,7 +8,7 @@ The installation script should be run at the command line, simply using:
 
 ```
 ./galacticusInstall.sh [options]
-``
+```
 
 When run without any options specified the script will interactively ask questions to determine how and where Galacticus should be installed. These questions are described in the following subsections.
 
