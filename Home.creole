@@ -1,6 +1,6 @@
 = Welcome to the Galacticus installation scripts =
 
-This repo contains scripts which attempt to install the [[https://bitbucket.org/galacticusdev/galacticus/wiki/Home|Galacticus]] semi-analytic model. They are intended for use on Linux systems.
+This repo contains scripts which attempt to install the [[https://github.com/galacticusorg/galacticus|Galacticus]] semi-analytic model. They are intended for use on Linux systems.
 
 == Usage ==
 
