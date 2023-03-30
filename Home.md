@@ -22,14 +22,14 @@ If run as a regular user the script will ask if you want to attempt to install a
 
 If you answer "no" you will be asked to provide a path to which tools and libraries should be installed. This could be your home directory or any other directory where you have write permissions.
 
-If you choose to install as root you will also be asked if a package manager should be used to install libraries and tool when possible. Currently the {{{yum}}} and {{{apt}}} package managers are supported.
+If you choose to install as root you will also be asked if a package manager should be used to install libraries and tool when possible. Currently the `yum` and `apt` package managers are supported.
 
 ### Installation level
 
 The script will next ask for what level of installation you want. There are three options:
-* {{{binary}}} A precompiled binary executable of Galacticus will be installed. This requires no installation of other tools or libraries and so is the easiest and fastest install. However, you won't be able to modify the source code yourself.
-* {{{minimal}}} This option installs the bare minimum set of tools and libraries needed to build Galacticus from source. This is recommended if you want to be able to modify the Galacticus source code.
-* {{{full}}} This option installs additional optional libraries that give the full functionality of Galacticus. This is recommended only if you need this full functionality. 
+* `binary` A precompiled binary executable of Galacticus will be installed. This requires no installation of other tools or libraries and so is the easiest and fastest install. However, you won't be able to modify the source code yourself.
+* `minimal` This option installs the bare minimum set of tools and libraries needed to build Galacticus from source. This is recommended if you want to be able to modify the Galacticus source code.
+* `full` This option installs additional optional libraries that give the full functionality of Galacticus. This is recommended only if you need this full functionality. 
 
 ### Number of cores to use
 
@@ -41,7 +41,7 @@ Once all tools are installed you will be asked for the path to which Galacticus 
 
 ### Set environment variables
 
-Galacticus requires certain environment variables be set to point to its installation locations. The script will ask you if you want it to automatically add these to your {{{.bashrc}}} or {{{.cshrc}}} files so that the environment variables are automatically set.
+Galacticus requires certain environment variables be set to point to its installation locations. The script will ask you if you want it to automatically add these to your `.bashrc` or `.cshrc` files so that the environment variables are automatically set.
 
 ## Command line options
 
