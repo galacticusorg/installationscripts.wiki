@@ -2,7 +2,7 @@
 
 This repo contains scripts which attempt to install the [Galacticus](https://github.com/galacticusorg/galacticus) semi-analytic model. They are intended for use on Linux systems.
 
-## Usage
+## Linux installs
 
 The installation script should be run at the command line, simply using:
 
